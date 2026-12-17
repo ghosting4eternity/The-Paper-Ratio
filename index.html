@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Why is A4 paper called A4? Discover the mathematics behind the world's most familiar paper size.">
+
+    <title>The Paper Ratio — Why A4 Is A4</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<div class="reading-progress" id="readingProgress"></div>
+
+
+<header class="navbar">
+    <a href="#" class="logo">
+        <span class="logo-mark">P.</span>
+        <span>THE PAPER RATIO</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+        ☰
+    </button>
+
+
+<nav id="navMenu">
+    <a href="#mystery">The Mystery</a>
+    <a href="#experiment">Experiment</a>
+    <a href="#mathematics">Mathematics</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#history">History</a>
+    <a href="#challenge">Challenge</a>
+</nav>
+
+</header>
+
+<main>
+
+    <!-- HERO -->
+    <section class="hero" id="mystery">
+
+        <div class="hero-content">
+            <span class="eyebrow">
+                AN EXPLORATION OF EVERYDAY MATHEMATICS
+            </span>
+
+            <h1>
+                WHY IS<br>
+                <span>A4</span> CALLED A4?
+            </h1>
+
+            <p class="hero-description">
+                A simple sheet of paper. A peculiar name.
+                And a mathematical idea hiding in plain sight.
+            </p>
+
+            <a href="#introduction" class="explore-button">
+                DISCOVER THE SECRET <span>↘</span>
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="paper-shadow"></div>
+
+            <div class="paper-sheet">
+                <span class="paper-label">A4</span>
+                <span class="paper-dimension">210 × 297 mm</span>
+                <div class="paper-line"></div>
+                <span class="paper-series">ISO 216 · A SERIES</span>
+            </div>
+
+            <div class="dimension dimension-width">210 mm</div>
+            <div class="dimension dimension-height">297 mm</div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>01 — EVERYDAY OBJECTS, EXTRAORDINARY IDEAS</span>
+            <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="introduction section" id="introduction">
+
+        <div class="section-label">01 / THE QUESTION</div>
+
+        <div class="intro-content">
+            <h2>
+                Have you ever wondered why paper has
+                <span>such unusual dimensions?</span>
+            </h2>
+
+            <p>
+                Most of us use A4 paper every day. We write on it,
+                print documents on it, and fold it into notebooks.
+                But its dimensions — 210 × 297 millimetres — seem
+                rather unusual.
+            </p>
+
+            <p>
+                Why these numbers? Why the letter A? And what
+                does the number 4 actually mean?
+            </p>
+
+            <p class="intro-highlight">
+                The answer begins with a sheet of paper that is
+                exactly one square metre in area.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- FUTURE SECTIONS -->
+    
+<section class="experiment-section" id="experiment">
+    <div class="section-heading">
+        <span class="handwritten-label">A little experiment</span>
+        <h2>One sheet. Five sizes.</h2>
+        <p>
+            What happens when you fold a sheet of paper in half?
+            Explore the A-series, one fold at a time.
+        </p>
+    </div>
+
+    <div class="experiment-board">
+        <div class="experiment-info">
+            <span class="experiment-label">CURRENT SHEET</span>
+            <h3 id="paperName">A0</h3>
+            <p id="paperDimensions">841 × 1189 mm</p>
+            <p id="paperArea">Area: approximately 1 square metre</p>
+        </div>
+
+        <div class="paper-display">
+            <div class="paper-sheet" id="paperSheet">
+                <span id="paperSheetLabel">A0</span>
+            </div>
+        </div>
+
+        <div class="experiment-controls">
+            <button id="previousSize" type="button" disabled>
+                ← Previous
+            </button>
+
+            <span id="foldCounter">0 / 4 folds</span>
+
+            <button id="nextSize" type="button">
+                Fold in half →
+            </button>
+        </div>
+
+        <div class="size-progress" id="sizeProgress">
+            <span class="active">A0</span>
+            <span>A1</span>
+            <span>A2</span>
+            <span>A3</span>
+            <span>A4</span>
+        </div>
+
+        <p class="experiment-note" id="experimentNote">
+            Start with A0 — a sheet with an area of approximately one square metre.
+        </p>
+    </div>
+</section>
+
+    <section class="placeholder-section" id="mathematics">
+        <span>03 / THE MATHEMATICS</span>
+        <p>A ratio with a remarkable property.</p>
+    </section>
+
+
+<section class="mathematics-section" id="mathematics">
+    <div class="section-heading">
+        <span class="handwritten-label">The mathematical secret</span>
+        <h2>Why √2?</h2>
+        <p>
+            There is a mathematical reason why an A4 sheet can be
+            halved without changing its proportions.
+        </p>
+    </div>
+
+    <div class="math-board">
+        <div class="math-explanation">
+            <span class="experiment-label">THE GOLDEN RELATIONSHIP</span>
+            <h3>A ratio that never changes.</h3>
+            <p>
+                Imagine cutting a rectangular sheet exactly in half,
+                parallel to its shorter side. The new rectangle has
+                the same proportions as the original.
+            </p>
+
+            <div class="equation">
+                <span>Long side</span>
+                <span class="fraction-line"></span>
+                <span>Short side</span>
+                <span>= √2</span>
+            </div>
+
+            <p class="math-handwritten">
+                Approximately 1.41421356...
+            </p>
+        </div>
+
+        <div class="math-visual">
+            <div class="ratio-paper" id="ratioPaper">
+                <span>√2</span>
+            </div>
+            <div class="ratio-dimensions">
+                <span>1 unit</span>
+                <span>√2 units</span>
+            </div>
+        </div>
+
+        <div class="ratio-explorer">
+            <h3>Explore the ratio</h3>
+            <p>
+                Change the rectangle's long-side ratio and observe
+                how it compares with the A-series standard.
+            </p>
+
+            <label for="ratioSlider">
+                Long side: <strong id="ratioValue">1.414</strong>
+            </label>
+
+            <input
+                type="range"
+                id="ratioSlider"
+                min="1"
+                max="2"
+                step="0.001"
+                value="1.414"
+            >
+
+            <div class="ratio-result">
+                <span>Difference from √2</span>
+                <strong id="ratioDifference">0.0002</strong>
+            </div>
+
+            <p id="ratioMessage" class="ratio-message">
+                Almost exactly the A-series ratio!
+            </p>
+        </div>
+    </div>
+</section>
+
+
+    
+<section class="history-section" id="history">
+    <div class="section-heading">
+        <span class="handwritten-label">A note from the past</span>
+        <h2>How the world agreed on paper.</h2>
+        <p>
+            A simple idea from Germany eventually became
+            an international standard.
+        </p>
+    </div>
+
+    <div class="history-timeline">
+
+        <article class="history-entry">
+            <div class="history-year">1922</div>
+            <div class="history-card">
+                <span class="history-tag">THE BEGINNING</span>
+                <h3>Germany introduces DIN 476</h3>
+                <p>
+                    Germany introduced the DIN 476 paper-size standard.
+                    It established the A-series system, based on a
+                    consistent aspect ratio and successive halving.
+                </p>
+                <span class="history-handwritten">
+                    One idea. A whole family of sizes.
+                </span>
+            </div>
+        </article>
+
+        <article class="history-entry">
+            <div class="history-year">1975</div>
+            <div class="history-card">
+                <span class="history-tag">INTERNATIONAL STANDARD</span>
+                <h3>ISO 216 is published</h3>
+                <p>
+                    The International Organization for Standardization
+                    published ISO 216, establishing the internationally
+                    recognized paper-size system.
+                </p>
+                <span class="history-handwritten">
+                    From a national standard to an international one.
+                </span>
+            </div>
+        </article>
+
+        <article class="history-entry">
+            <div class="history-year">TODAY</div>
+            <div class="history-card">
+                <span class="history-tag">EVERYDAY LIFE</span>
+                <h3>A4 becomes familiar worldwide</h3>
+                <p>
+                    A4 paper is now widely used for letters, schoolwork,
+                    office documents, printing and everyday writing
+                    in many countries.
+                </p>
+                <span class="history-handwritten">
+                    You probably have one nearby.
+                </span>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="history-conclusion">
+        <p>
+            A paper standard may seem like a small invention.
+            But a shared standard makes printing, copying,
+            storing and exchanging documents much simpler.
+        </p>
+    </div>
+</section>
+
+
+<!-- STAGE 5: PAPER SIZE CALCULATOR -->
+
+<section class="calculator-section" id="calculator">
+
+    <div class="section-heading">
+        <span class="handwritten-label">Try it yourself</span>
+        <h2>Which paper size do you need?</h2>
+        <p>
+            Choose a sheet, turn it around, and explore its dimensions.
+        </p>
+    </div>
+
+    <div class="calculator-board">
+
+        <div class="calculator-controls">
+            <label for="paperSizeSelect">SELECT PAPER SIZE</label>
+
+            <select id="paperSizeSelect">
+                <option value="0">A0</option>
+                <option value="1">A1</option>
+                <option value="2">A2</option>
+                <option value="3">A3</option>
+                <option value="4" selected>A4</option>
+            </select>
+
+            <label>PAPER ORIENTATION</label>
+
+            <div class="orientation-controls">
+                <button type="button" id="portraitButton" class="orientation-active">
+                    Portrait
+                </button>
+
+                <button type="button" id="landscapeButton">
+                    Landscape
+                </button>
+            </div>
+        </div>
+
+        <div class="calculator-result">
+
+            <div class="calculator-paper-area">
+                <div class="calculator-paper" id="calculatorPaper">
+                    <span id="calculatorPaperLabel">A4</span>
+                </div>
+            </div>
+
+            <div class="calculator-details">
+
+                <span class="experiment-label">YOUR PAPER</span>
+
+                <h3 id="calculatorName">A4</h3>
+
+                <div class="detail-row">
+                    <span>Dimensions</span>
+                    <strong id="calculatorDimensions">210 × 297 mm</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Area</span>
+                    <strong id="calculatorArea">0.06237 m²</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Aspect ratio</span>
+                    <strong id="calculatorRatio">1 : 1.4143</strong>
+                </div>
+
+                <div class="detail-row">
+                    <span>Next smaller size</span>
+                    <strong id="calculatorNext">A5</strong>
+                </div>
+
+                <p class="calculator-note" id="calculatorNote">
+                    A4 is commonly used for documents, notebooks and printing.
+                </p>
+
+            </div>
+        </div>
+
+        <p class="calculator-footer">
+            All dimensions are expressed in millimetres.
+            Areas are calculated from the nominal dimensions.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- STAGE 6: THE PAPER RATIO CHALLENGE -->
+
+<section class="quiz-section" id="challenge">
+
+    <div class="section-heading">
+        <span class="handwritten-label">A little challenge</span>
+        <h2>Have you figured it out?</h2>
+        <p>
+            Five questions. One paper standard. Let's see what you remember.
+        </p>
+    </div>
+
+    <div class="quiz-board" id="quizBoard">
+
+        <div class="quiz-top">
+            <span id="questionCounter">QUESTION 01 / 05</span>
+            <span id="scoreCounter">SCORE: 0</span>
+        </div>
+
+        <div class="quiz-progress">
+            <div id="quizProgressBar"></div>
+        </div>
+
+        <div class="quiz-content" id="quizContent">
+
+            <span class="quiz-category">THE BASICS</span>
+
+            <h3 id="quizQuestion">
+                What does the A in A4 represent?
+            </h3>
+
+            <div class="quiz-options" id="quizOptions"></div>
+
+            <p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+
+            <button id="quizNextButton" type="button" disabled>
+                Next question →
+            </button>
+
+        </div>
+
+        <div class="quiz-result" id="quizResult" hidden>
+
+            <span class="handwritten-label">Your results</span>
+
+            <h3 id="quizFinalScore">0 / 5</h3>
+
+            <p id="quizFinalMessage"></p>
+
+            <button id="quizRestartButton" type="button">
+                Try again ↻
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <span class="footer-mark">A⁴</span>
+            <h2>THE PAPER RATIO</h2>
+            <p>
+                A small exploration of the mathematics,
+                geometry and history behind the A-series paper system.
+            </p>
+        </div>
+
+        <div class="footer-credits">
+            <p class="footer-heading">CREDITS</p>
+            
+            <p>
+                Collaborators:
+                <strong>Md. Al Sabit</strong> &
+                <strong>Saba Al Sazed</strong>
+                <p>Assicted by <strong>ChatGPT Free Version</strong></p>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 THE PAPER RATIO</span>
+        <span>Curiosity, measured on paper.</span>
+    </div>
+</footer>
+
+
+
+<button
+    class="back-to-top"
+    id="backToTop"
+    type="button"
+    aria-label="Back to top"
+    title="Back to top"
+>
+    ↑
+</button>
+
+</body>
+</html>
